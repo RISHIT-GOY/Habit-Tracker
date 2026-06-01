@@ -45,7 +45,12 @@ License
 - This project is licensed under the MIT License. See `LICENSE`.
 
 Screenshots & Demo
-- Add screenshots or a short GIF here showcasing the dashboard, calendar, and heatmap.
+![Habit Tracker dashboard](screenshots/Menu.png)
+![Habit Tracker dashboard](screenshots/Check_Habits.png)
+![Habit Tracker dashboard](screenshots/Heatmap.png)
+![Habit Tracker dashboard](screenshots/Sats.png)
+![Habit Tracker dashboard](screenshots/Calender.png)
+![Habit Tracker dashboard](screenshots/Search.png)
 
 Contact
-- Add your contact info or portfolio link here.
+rrishit.goyal@gmail.com
