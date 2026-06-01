@@ -45,12 +45,12 @@ License
 - This project is licensed under the MIT License. See `LICENSE`.
 
 Screenshots & Demo
-![Habit Tracker dashboard](screenshots/Menu.png)
-![Habit Tracker dashboard](screenshots/Check_Habits.png)
-![Habit Tracker dashboard](screenshots/Heatmap.png)
-![Habit Tracker dashboard](screenshots/Sats.png)
-![Habit Tracker dashboard](screenshots/Calender.png)
-![Habit Tracker dashboard](screenshots/Search.png)
+![Habit Tracker dashboard](Screenshots/Menu.png)
+![Habit Tracker dashboard](Screenshots/Check_Habits.png)
+![Habit Tracker dashboard](Screenshots/Heatmap.png)
+![Habit Tracker dashboard](Screenshots/Sats.png)
+![Habit Tracker dashboard](Screenshots/Calender.png)
+![Habit Tracker dashboard](Screenshots/Search.png)
 
 Contact
 rrishit.goyal@gmail.com
